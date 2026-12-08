@@ -1,0 +1,18 @@
+{
+  "name": "edzesnaplo_jwt",
+  "version": "1.0.0",
+  "description": "Ez a jwt tokenes bejelentkezés gyakorlása",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "Én",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
